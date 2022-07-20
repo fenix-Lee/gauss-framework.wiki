@@ -10,8 +10,10 @@ But trawling through JavaDoc is not always an effective way to learn how to make
 - Basic Utilities: [GaussBeanMapper]()
     - bean copy
     - bean copy with custom convertor
-- design pattern adoption: [GaussFactory]()
+- Design Pattern adoption: [GaussFactory]()
     - composition pattern with GaussFactory
     - factory creator
+- ***Cache mechanism: GaussCache(under development)***
+    - ***custom configuration***
 
 
