@@ -93,7 +93,7 @@ public class CarDTO {
     // omit getter and setter methods
 }
 ```
-Importantly, we wish to convert 'driver' to 'owner' if driver is 'private', now, we need to tell `GaussBeanMapper` a convertor with two fields conversion
+Importantly, we wish to convert 'driver' to 'owner' if driver is 'private', now, we need to tell `GaussBeanMapper` a convertor
 ```java
 @Mappers({
         @Mapper(target = CarDTO.class),
