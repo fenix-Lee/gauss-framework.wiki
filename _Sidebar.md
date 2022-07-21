@@ -1,7 +1,7 @@
 - Home
 - GaussBeanFactory
    - [getBean](https://github.com/fenix-Lee/gauss-framework/wiki/Basic-Utilities:--GaussBeanFactory#getbean)
-   - create
+   - [create](https://github.com/fenix-Lee/gauss-framework/wiki/Basic-Utilities:--GaussBeanFactory#create)
 - GaussBeanMapper
    - [mapping](https://github.com/fenix-Lee/gauss-framework/wiki/Basic-Utilities:-GaussBeanMapper#mapping)
    - [custom convertor](https://github.com/fenix-Lee/gauss-framework/wiki/Basic-Utilities:-GaussBeanMapper#custom-convertor)
