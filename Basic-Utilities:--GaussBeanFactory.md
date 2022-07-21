@@ -11,9 +11,9 @@ GaussBeanFactory is a 'dynamic' factory for bean achievement
 
 ## How to use it
 ### getBean
-- no longer require context injection if you need an instance 'controlled' by container
-suppose we have a service
+- no longer require context injection if you need an instance 'controlled' by container  
    ```java
+   // suppose we have a service
     @Service
     public class serviceImpl {
     
@@ -40,9 +40,9 @@ suppose we have a service
    ```
    
    ### Create
-   - what if we need an object that is not controlled by container. we have to use `new Object()` mechanism to create an object. Now GaussBeanFactory has done that for you
-   suppose we have a Car object
+   - What if we need an object that is not controlled by container. We have to use `new Object()` mechanism to create an object. Now `GaussBeanFactory` has done that for you
    ```java
+   // suppose we have a Car object
    public class Car {
    
         private String name;
@@ -62,7 +62,7 @@ suppose we have a service
         // omit getter and setter method
    }
    ```
-   This is an ordinary plain Java object that we have to create it other use `new Car()` or Java reflection. Now `GaussBeanFactory` will do it for you
+   This is an ordinary plain Java object that we have to create it either use `new Car()` or Java reflection. Now `GaussBeanFactory` will do it for you
    ```java
    Car myCar = GaussBeanFactory.create(Car.class);
    ```
@@ -70,4 +70,4 @@ suppose we have a service
    ```java
    Car myCar = GaussBeanFactory.create(Car.class, "my car", 1, "gauss");
    ```
-   - ***remember don't declare too many constructors and the number of args are same between two with same class type otherwise `GaussBeanFactory` will be confused***
+   - ***REMEMBER don't declare too many constructors and the number of args are same between two with same class type otherwise `GaussBeanFactory` will be confused***
