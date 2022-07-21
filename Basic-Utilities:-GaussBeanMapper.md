@@ -130,6 +130,6 @@ CarDTO carDto = GaussBeanMapper.mapping(myCar, CarDTO.class);
 - use `@Mappers` to declare two or more mapper targets(as well as `@Mappings`)
 - `processor` that  tells `GaussBeanMapper` which convertor is needed and `tag` that tells `GaussBeanMapper` which function is to use for conversion are both required for two fields that have different types
 - `@GaussConvertor` will be driven by Gauss Engine if the interface is a 'convertor' with conversion function(s).
-- Yes, you only need to declare conversion function within `@GaussConvertor`(convertor ***must*** be an interface)
+- Yes, you only need to declare conversion function within `@GaussConvertor`(convertor ***must*** be an interface but inner class is optional, you may define your convertor anywhere in your project)
 - More importantly, the value of tag(in `FieldMapping`) should be as the same as `@GaussConvertor.Role`'s tag
 - Sorry, we have to `extends GaussCustomConvertor` when we declare a convertor driven by Gauss engine
