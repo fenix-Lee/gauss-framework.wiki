@@ -116,7 +116,7 @@ public class Car {
     // omit getter and setter methods
     
     @GaussConvertor
-    interface CarInnerConvertor {
+    interface CarInnerConvertor extends GaussCustomConvertor{
 
         @GaussConvertor.Role(tag = "owner")
         GaussConversion<String, Owner> owner = (s, d) -> Owner.convert(s);
@@ -132,3 +132,4 @@ CarDTO carDto = GaussBeanMapper.mapping(myCar, CarDTO.class);
 - `@GaussConvertor` will be driven by Gauss Engine if the interface is a 'convertor' with conversion function(s).
 - Yes, you only need to declare conversion function within `@GaussConvertor`(convertor ***must*** be an interface)
 - More importantly, the value of tag(in `FieldMapping`) should be as the same as `@GaussConvertor.Role`'s tag
+- Sorry, we have to `extends GaussCustomConvertor` when we declare a convertor driven by Gauss engine
