@@ -3,7 +3,7 @@
    - getBean
    - create
 - GaussBeanMapper
-   - mapping
+   - [mapping](https://github.com/fenix-Lee/gauss-framework/wiki/Basic-Utilities:-GaussBeanMapper#mapping)
    - register
 - GaussFactory
    - @Chain
