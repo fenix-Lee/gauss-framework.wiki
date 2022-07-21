@@ -17,9 +17,7 @@ GaussBeanFactory is a 'dynamic' factory for bean achievement
     @Service
     public class serviceImpl {
     
-        private BaseDao name;
-
-        public Car(){}
+        private BaseDao dao;
         
         // omit other methods
     }
