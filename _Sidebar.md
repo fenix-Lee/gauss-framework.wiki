@@ -1,6 +1,6 @@
 - Home
 - GaussBeanFactory
-   - getBean
+   - [getBean](https://github.com/fenix-Lee/gauss-framework/wiki/Basic-Utilities:--GaussBeanFactory#getbean)
    - create
 - GaussBeanMapper
    - [mapping](https://github.com/fenix-Lee/gauss-framework/wiki/Basic-Utilities:-GaussBeanMapper#mapping)
