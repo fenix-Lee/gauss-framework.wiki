@@ -21,10 +21,10 @@ GaussBeanFactory is a 'dynamic' factory for bean achievement
 
         public Car(){}
         
-        // ommit other methods
+        // omit other methods
     }
    ```
-   This is a normal Java bean that we usually create for our project and apparently it's controlled by ***Spring*** container(by default). Tradditionly, we inject this service by `@Autowired` annotation if needed.
+   This is a normal Java bean that we usually create for our project and apparently it's controlled by ***Spring*** container(by default). Traditionally, we inject this service by `@Autowired` annotation if needed.
    ```java
    public class CarController
    
