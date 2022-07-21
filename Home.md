@@ -10,7 +10,7 @@ But trawling through JavaDoc is not always an effective way to learn how to make
 - Basic Utilities: [GaussBeanMapper](https://github.com/fenix-Lee/gauss-framework/wiki/Basic-Utilities:-GaussBeanMapper)
     - bean copy
     - bean copy with custom convertor
-- Design Pattern adoption: [GaussFactory]()
+- Design Pattern adoption: [GaussFactory](https://github.com/fenix-Lee/gauss-framework/wiki/design-pattern-adoption:-GaussFactory)
     - composition pattern with GaussFactory
     - factory creator
 - ***Cache mechanism: GaussCache(under development)***
