@@ -5,7 +5,7 @@ But trawling through JavaDoc is not always an effective way to learn how to make
 
 - Basic Utilities:  [GaussBeanFactory](https://github.com/fenix-Lee/gauss-framework/wiki/Basic-Utilities:--GaussBeanFactory)
    - getBean from 'container'
-   - create object with custom cloneable function
+   - create object
    - ***set Application Context by client if wish to change underlying mechanism***
 - Basic Utilities: [GaussBeanMapper]()
     - bean copy
