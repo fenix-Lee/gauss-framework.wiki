@@ -116,7 +116,7 @@ public class Car {
     // omit getter and setter methods
     
     @GaussConvertor
-    interface CarInnerConvertor extends GaussCustomConvertor{
+    interface CarInnerConvertor {
 
         @GaussConvertor.Role(tag = "owner")
         GaussConversion<String, Owner> owner = (s, d) -> Owner.convert(s);
@@ -132,7 +132,6 @@ CarDTO carDto = GaussBeanMapper.mapping(myCar, CarDTO.class);
 - `@GaussConvertor` will be driven by Gauss Engine if the interface is a 'convertor' with conversion function(s).
 - Yes, you only need to declare conversion function within `@GaussConvertor`(convertor ***must*** be an interface but inner class is optional, you may define your convertor anywhere in your project)
 - More importantly, the value of tag(in `FieldMapping`) should be as the same as `@GaussConvertor.Role`'s tag
-- Sorry, we have to `extends GaussCustomConvertor` when we declare a convertor driven by Gauss engine
 
 ### register
 HELP! the object is only readable and how can I annotate `@Mapper` to this class. Calm down, Gauss Engine has already considered that situation.  First and foremost, `GaussBeanMapper` is a Bi-direction copy tool(by default) as long as you have one feild mapping for each one(`@FieldMapping`'s fieldNames got only one value) if both files are only readable, you also may register a 'temporary' mapping strategy(every time you reload your project have to do it again) to `GaussBeanMapper`
