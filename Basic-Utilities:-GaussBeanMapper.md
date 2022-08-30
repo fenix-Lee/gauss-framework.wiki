@@ -133,8 +133,8 @@ CarDTO carDto = GaussBeanMapper.mapping(myCar, CarDTO.class);
 - Yes, you only need to declare conversion function within `@GaussConvertor`(convertor ***must*** be an interface but inner class is optional, you may define your convertor anywhere in your project)
 - More importantly, the value of tag(in `FieldMapping`) should be as the same as `@GaussConvertor.Role`'s tag
 
-### register
-HELP! the object is only readable and how can I annotate `@Mapper` to this class. Calm down, Gauss Engine has already considered that situation.  First and foremost, `GaussBeanMapper` is a Bi-direction copy tool(by default) as long as you have one feild mapping for each one(`@FieldMapping`'s fieldNames got only one value) if both files are only readable, you also may register a 'temporary' mapping strategy(every time you reload your project have to do it again) to `GaussBeanMapper`
+### Register
+HELP! The OBJECT is only readable and how can I annotate `@Mapper` to this class. Calm down, Gauss Engine has already considered that situation.  First and foremost, `GaussBeanMapper` is a Bi-direction copy tool(by default) as long as you have one feild mapping for each one(`@FieldMapping`'s fieldNames got only one value) if both files are only readable, you also may register a 'temporary' mapping strategy(every time you reload your project have to do it again) to `GaussBeanMapper`
 - you need to prepare three parameters
     - source class: the object you need to map from
     - target class: the object you need to map to
